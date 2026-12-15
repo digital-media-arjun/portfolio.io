@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arjun Gupta | Group Head, Digital Media</title>
+<meta name="description" content="Arjun Gupta — Group Head with 13+ years in media strategy and paid media marketing. Specialist in media planning, performance campaigns, and account management across global brands.">
+<style>
+  /* Design tokens */
+  :root {
+    --ink: #0f172a;
+    --paper: #ffffff;
+    --muted: #475569;
+    --line: #e2e8f0;
+    --accent: #0ea5e9;   /* media-industry sky blue */
+    --accent-dark: #0284c7;
+    --bg-tint: #f8fafc;
+    --font-main: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --font-display: "Georgia", "Times New Roman", serif;
+    --radius: 0.25rem;
+    --shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --container: 720px;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    font-family: var(--font-main);
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  /* Layout */
+  .container {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+
+  header {
+    padding: 3rem 0 4rem;
+    text-align: center;
+  }
+
+  .hero-name {
+    font-family: var(--font-display);
+    font-size: 3rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin: 0 0 0.5rem;
+    color: var(--ink);
+  }
+
+  .hero-role {
+    font-size: 1.25rem;
+    color: var(--accent-dark);
+    margin: 0 0 0.25rem;
+    font-weight: 600;
+  }
+
+  .hero-tagline {
+    font-size: 1rem;
+    color: var(--muted);
+    margin: 0 0 1.5rem;
+    max-width: 480px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-meta {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+    font-size: 0.875rem;
+    color: var(--muted);
+  }
+
+  .hero-meta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+
+  /* Sections */
+  section {
+    padding: 4rem 0;
+    border-top: 1px solid var(--line);
+  }
+
+  section h2 {
+    font-family: var(--font-display);
+    font-size: 1.75rem;
+    margin: 0 0 1rem;
+    color: var(--ink);
+  }
+
+  section p {
+    color: var(--muted);
+    max-width: 600px;
+    margin: 0 0 2rem;
+    font-size: 1.05rem;
+  }
+
+  /* About */
+  .about-text {
+    font-size: 1.05rem;
+    color: #334155;
+    line-height: 1.7;
+  }
+
+  /* Experience timeline */
+  .timeline {
+    position: relative;
+    padding-left: 1.25rem;
+  }
+
+  .timeline::before {
+    content: "";
+    position: absolute;
+    left: 0.45rem;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--line);
+  }
+
+  .job {
+    position: relative;
+    margin-bottom: 2.5rem;
+  }
+
+  .job::before {
+    content: "";
+    position: absolute;
+    left: -0.8rem;
+    top: 0.55rem;
+    width: 0.7rem;
+    height: 0.7rem;
+    background: var(--accent);
+    border: 2px solid var(--paper);
+    border-radius: 50%;
+  }
+
+  .job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 0.25rem;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .job-title {
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: var(--ink);
+  }
+
+  .job-company {
+    font-weight: 500;
+    color: var(--accent-dark);
+  }
+
+  .job-dates {
+    font-size: 0.875rem;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  .job-location {
+    font-size: 0.875rem;
+    color: var(--muted);
+    margin-left: 0.5rem;
+  }
+
+  .job ul {
+    margin: 0.75rem 0 0;
+    padding-left: 1.15rem;
+    color: #334155;
+  }
+
+  .job li {
+    margin-bottom: 0.5rem;
+    line-height: 1.5;
+  }
+
+  /* Certifications */
+  .certs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+  }
+
+  .cert {
+    border: 1px solid var(--line);
+    background: var(--paper);
+    padding: 0.6rem 1rem;
+    border-radius: var(--radius);
+    font-size: 0.875rem;
+    color: var(--ink);
+    box-shadow: var(--shadow);
+  }
+
+  /* Skills */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+  }
+
+  .skill-category {
+    border: 1px solid var(--line);
+    background: var(--paper);
+    border-radius: var(--radius);
+    padding: 1.25rem;
+    box-shadow: var(--shadow);
+  }
+
+  .skill-category h3 {
+    margin: 0 0 0.75rem;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--accent-dark);
+    font-weight: 700;
+  }
+
+  .skill-category ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .skill-category li {
+    margin-bottom: 0.4rem;
+    font-size: 0.9rem;
+    color: #334155;
+    line-height: 1.4;
+  }
+
+  /* Contact */
+  .contact-card {
+    border: 1px solid var(--line);
+    background: var(--bg-tint);
+    border-radius: var(--radius);
+    padding: 2rem;
+    max-width: 480px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .contact-card h2 {
+    margin-top: 0;
+  }
+
+  .contact-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin: 1rem 0;
+    font-size: 1rem;
+    color: #334155;
+  }
+
+  .contact-item a {
+    color: var(--ink);
+    font-weight: 500;
+  }
+
+  /* Footer */
+  footer {
+    padding: 3rem 0;
+    border-top: 1px solid var(--line);
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+
+  /* Responsive */
+  @media (max-width: 640px) {
+    .hero-name { font-size: 2.25rem; }
+    .hero-role { font-size: 1.1rem; }
+    .timeline { padding-left: 0.75rem; }
+    .timeline::before { left: 0.2rem; }
+    .job::before { left: -0.6rem; }
+    .job-header { flex-direction: column; align-items: flex-start; }
+    .job-dates { white-space: normal; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <h1 class="hero-name">Arjun Gupta</h1>
+    <div class="hero-role">Group Head — Digital Media</div>
+    <p class="hero-tagline">13+ years of media strategy and paid media marketing across global brands. Specialist in media planning, integrated campaigns, and account management.</p>
+    <div class="hero-meta">
+      <span>📍 Mumbai, India</span>
+      <span>✉️ arjunrulz1@gmail.com</span>
+      <span>🔗 linkedin.com/in/arjun-gupta-digital</span>
+      <span>📞 +91-9819474361</span>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="container">
+    <h2>About</h2>
+    <p class="about-text">
+      Group Head with 13+ years of experience in the industry, specializing in media strategy and paid media marketing.
+      Track record of leading media strategy and account management across large, diverse client portfolios and delivering
+      results for numerous clients. Skilled in biddable platforms, media planning, and vendor management for branding and
+      performance campaigns. Holds a B.Sc. Computer Science degree from Mumbai University.
+    </p>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="container">
+    <h2>Experience</h2>
+    <div class="timeline">
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <div class="job-title">Group Head</div>
+            <div class="job-company">PivotRoots</div>
+          </div>
+          <div>
+            <span class="job-dates">May 2026 – Oct 2026</span>
+            <span class="job-location">Mumbai</span>
+          </div>
+        </div>
+        <ul>
+          <li>Led media strategy and account management for a diverse client portfolio, including Tata Trent (Star Bazaar & StarQuik), Midascare, Pizza Hut, and AbisPro.</li>
+          <li>Designed media strategy and approach for each account based on budget, business objective, and market opportunity.</li>
+          <li>Introduced new platforms and data-backed recommendations to clients, using market and audience trends.</li>
+          <li>Led media strategy for the Pizza Hut launch campaign, driving reach and brand awareness across platforms.</li>
+          <li>Partnered with internal and client teams to turn business objectives into clear and efficient media plans.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <div class="job-title">Senior Director</div>
+            <div class="job-company">Mindshare Fulcrum</div>
+          </div>
+          <div>
+            <span class="job-dates">Nov 2025 – May 2026</span>
+            <span class="job-location">Mumbai</span>
+          </div>
+        </div>
+        <ul>
+          <li>Led and managed a team of 7 members, ensuring smooth planning and execution of campaigns.</li>
+          <li>Took complete ownership of the haircare category (shampoo brands) for strategic planning and performance.</li>
+          <li>Shifted focus towards integrated media planning to improve overall campaign impact.</li>
+          <li>Built a strong understanding of the business and market to support scaling of Share of Voice (SOV).</li>
+          <li>Ensured all outputs were delivered in line with the planned strategy and timelines.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <div class="job-title">Account Controller</div>
+            <div class="job-company">Madison Communication</div>
+          </div>
+          <div>
+            <span class="job-dates">Feb 2024 – Jul 2025</span>
+            <span class="job-location">Mumbai</span>
+          </div>
+        </div>
+        <ul>
+          <li>Handled key accounts: Raymond Apparel (₹45 Cr./year), Balaji Wafers (₹4 Cr./year), Bandhan Bank (₹2 Cr./year).</li>
+          <li>Built strategies aligned with client goals and picked the right platforms for maximum impact.</li>
+          <li>Planned campaigns using DV360 Reach Planner, Meta Ads Manager, and Keyword Planner for precise targeting.</li>
+          <li>Created Annual Operating Plans (AOPs) and Plan-at-Glances (PAGs), balancing branding and performance.</li>
+          <li>Led a 7-member team, ensuring quality execution and reporting across campaigns.</li>
+          <li>Prepared campaign reports and end-of-campaign analysis.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <div class="job-title">Senior Paid Media Manager</div>
+            <div class="job-company">Publicis Group: Zenith Media</div>
+          </div>
+          <div>
+            <span class="job-dates">Jan 2022 – Feb 2024</span>
+            <span class="job-location">Mumbai</span>
+          </div>
+        </div>
+        <ul>
+          <li>Managed many clients, including ICICI HFC (₹1 Cr./year), Fullerton Personal Loan (₹4.8 Cr./year), Eureka Forbes (₹18 Cr./year), Luxottica (₹6 Cr./year), and Torrent Pharma (₹1 Cr./year).</li>
+          <li>Led and motivated teams to deliver the planned results.</li>
+          <li>Found new opportunities to grow client business and increased investment in paid media to improve brand visibility.</li>
+          <li>Increased leads and sales for all clients through well-planned campaigns.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <div class="job-title">Senior PPC Executive</div>
+            <div class="job-company">Ethinos Pvt. Ltd.</div>
+          </div>
+          <div>
+            <span class="job-dates">Feb 2021 – Dec 2021</span>
+            <span class="job-location">Mumbai</span>
+          </div>
+        </div>
+        <ul>
+          <li>Managed multiple clients, including Capgemini (₹4 Cr./year), Aon HR (₹6.5 Cr./year), and SpiceMoney (₹4 Cr./year).</li>
+          <li>Found and targeted the right audience groups using paid media to increase leads, investments, and sales.</li>
+          <li>Built marketing plans together with clients to find new opportunities to improve results.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <div class="job-title">Senior PPC Executive</div>
+            <div class="job-company">Metier Media Pvt. Ltd.</div>
+          </div>
+          <div>
+            <span class="job-dates">Apr 2018 – Feb 2021</span>
+            <span class="job-location">Mumbai</span>
+          </div>
+        </div>
+        <ul>
+          <li>Worked on 3 clients: LoanTap (₹5.4 Cr./year), HDFC Home Loan (₹10.8 Cr./year), and Akbar Travels.</li>
+          <li>Researched keywords and targeted the right audience groups using paid media to increase leads for all clients.</li>
+          <li>Worked closely with clients to build and run marketing plans and give practical solutions to help them reach business goals.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <div class="job-title">E-Commerce Manager</div>
+            <div class="job-company">Planet SuperHeroes Pvt. Ltd.</div>
+          </div>
+          <div>
+            <span class="job-dates">Apr 2017 – Apr 2018</span>
+            <span class="job-location">Mumbai</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <div class="job-title">E-Commerce Manager</div>
+            <div class="job-company">Hi-Tech Enterprises</div>
+          </div>
+          <div>
+            <span class="job-dates">Apr 2016 – Apr 2017</span>
+            <span class="job-location">Mumbai</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <div class="job-title">Senior E-Commerce Executive</div>
+            <div class="job-company">Onlinebecho Solutions India Pvt. Ltd.</div>
+          </div>
+          <div>
+            <span class="job-dates">Apr 2015 – Apr 2016</span>
+            <span class="job-location">Mumbai</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <div class="job-title">Senior E-Commerce Executive</div>
+            <div class="job-company">Iksula Services</div>
+          </div>
+          <div>
+            <span class="job-dates">Sep 2013 – Apr 2015</span>
+            <span class="job-location">Mumbai</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="certifications">
+  <div class="container">
+    <h2>Certifications</h2>
+    <div class="certs">
+      <span class="cert">Meta Certified Media Buying Professional</span>
+      <span class="cert">Meta Certified Media Planning Professional</span>
+      <span class="cert">Google Ads Video Certification</span>
+      <span class="cert">Google Ads Search Certification</span>
+      <span class="cert">Google Ads Display Certification</span>
+      <span class="cert">Graduate of GNIIT Program</span>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-category">
+        <h3>Paid Media Platforms</h3>
+        <ul>
+          <li>Google Ads (Search, Display, Video)</li>
+          <li>Meta Ads, Microsoft Ads</li>
+          <li>Snapchat Ads, ChatGPT Ads</li>
+          <li>Google Merchant Center</li>
+          <li>DV360, Programmatic Advertising</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Media Strategy &amp; Planning</h3>
+        <ul>
+          <li>Media Strategy, Media Planning</li>
+          <li>Integrated Media Planning, Media Buying</li>
+          <li>Annual Operating Plans (AOP)</li>
+          <li>Plan-at-Glance (PAG)</li>
+          <li>Share of Voice (SOV)</li>
+          <li>Brand Awareness</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Performance Marketing</h3>
+        <ul>
+          <li>Lead Generation, Pay Per Click (PPC)</li>
+          <li>Bid Management, Retargeting</li>
+          <li>Funnel Optimization, Conversion Rate Optimization</li>
+          <li>Campaign Optimization, User Acquisition</li>
+          <li>Catalogue Ads</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Audience &amp; Market Research</h3>
+        <ul>
+          <li>Google Keyword Planner, Reach Planner</li>
+          <li>Google Trends, Comscore</li>
+          <li>GWI, Data.ai, Insight Finder</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Reporting &amp; Analytics</h3>
+        <ul>
+          <li>Google Analytics, Google Looker Studio</li>
+          <li>Microsoft Excel, Microsoft PowerPoint</li>
+          <li>Performance Metrics Analysis, CPM</li>
+          <li>Campaign Reporting</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Leadership &amp; Client Skills</h3>
+        <ul>
+          <li>Team Leadership, Account Management</li>
+          <li>Client Management, Vendor Management</li>
+          <li>Budget Planning</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <h2>Get in Touch</h2>
+    <div class="contact-card">
+      <h2>Contact</h2>
+      <div class="contact-item">
+        <span>✉️</span>
+        <a href="mailto:arjunrulz1@gmail.com">arjunrulz1@gmail.com</a>
+      </div>
+      <div class="contact-item">
+        <span>📞</span>
+        <a href="tel:+919819474361">+91-9819474361</a>
+      </div>
+      <div class="contact-item">
+        <span>🔗</span>
+        <a href="https://linkedin.com/in/arjun-gupta-digital" target="_blank" rel="noopener">LinkedIn Profile</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>© 2026 Arjun Gupta — Built for a career in digital media.</p>
+  </div>
+</footer>
+
+</body>
+</html>
